@@ -19,8 +19,9 @@
 
 DEVICE_PATH := device/sony/mermaid
 
-# Display
-TARGET_SCREEN_DENSITY := 420
+# Display: 320 dpi, the same physical UI size as the XA2 at 320 and the XZ2C at 360 (about
+# 0.75 x ppi; this 6.5" 2520x1080 panel is ~422 ppi). Stock is 420.
+TARGET_SCREEN_DENSITY := 320
 
 # HIDL
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml

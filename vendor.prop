@@ -18,3 +18,6 @@ ro.vendor.recovery.usb.adb.pid=0x3203
 # mass storage build their product IDs from it. From Sony Open
 # Devices' device tree.
 ro.vendor.usb.pid_suffix=203
+
+# XperiaParts: stock screen density (Display density switch, stock-size unlock pattern)
+ro.vendor.xperiaparts.stock_density=420
