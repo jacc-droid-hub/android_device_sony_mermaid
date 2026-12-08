@@ -9,3 +9,12 @@ ro.semc.version.sw=1316-7326
 ro.semc.version.sw_revision=53.1.A.2.2
 ro.semc.version.sw_type=user
 ro.semc.version.sw_variant=GLOBAL-A1
+
+# Recovery adb/sideload USB IDs: Sony's, as Android uses (see bootable/recovery etc/init.rc)
+ro.vendor.recovery.usb.vid=0x0FCE
+ro.vendor.recovery.usb.adb.pid=0x3203
+
+# Sony USB product ID suffix (0x<mode>203): nile-common's USB configs and XperiaParts USB
+# mass storage build their product IDs from it. From Sony Open
+# Devices' device tree.
+ro.vendor.usb.pid_suffix=203
