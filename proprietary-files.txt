@@ -427,3 +427,18 @@ vendor/etc/thermal-engine.conf
 vendor/bin/cnss-daemon
 vendor/etc/wifi/bdwlan.bin
 vendor/etc/wifi/bdwlanb1.bin
+
+# Camera app - from I3223 53.1.A.3.134 (the ODM build of the camera, made for this Qualcomm camera HAL)
+-app/CameraAddonPermission/CameraAddonPermission.apk
+-app/CameraCommonPermission/CameraCommonPermission.apk
+-app/CameraExtensionPermission-release/CameraExtensionPermission-release.apk
+etc/permissions/com.sonymobile.camera.addon.xml
+-priv-app/ArtFilterCamera-xxhdpi-release/ArtFilterCamera-xxhdpi-release.apk
+-priv-app/CameraCommon/CameraCommon.apk
+-priv-app/CameraPanorama-release/CameraPanorama-release.apk
+-priv-app/DualCameraEffect/DualCameraEffect.apk
+-priv-app/SemcCameraUI-odm-xxhdpi-release/SemcCameraUI-odm-xxhdpi-release.apk
+-priv-app/SomcMovieCreator-release/SomcMovieCreator-release.apk
+
+# Camera add-on library - from H8314 52.1.A.3.137 (the stock one is odexed; this is the dex jar lilac and pioneer use too)
+framework/com.sonymobile.camera.addon_impl.jar|7e62fd25124da6f64c44ca47a10259e76f6b2971
