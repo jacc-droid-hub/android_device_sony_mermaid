@@ -10,6 +10,17 @@ ro.semc.version.sw_revision=53.1.A.2.2
 ro.semc.version.sw_type=user
 ro.semc.version.sw_variant=GLOBAL-A1
 
+# XperiaParts modem page: ModemConfig + the MCFG switcher (nile.mk, init.qcom.rc)
+ro.vendor.xperiaparts.modem=mcfg
+ro.vendor.xperiaparts.modem.confdir=/vendor/modemconf
+
+# XperiaParts charge profile: FG aging profiles 0 (4380 mV) .. 3 (4245 mV), from the kernel's
+# fg-gen3-batterydata-mermaid-byd-4380mv .. 4245mv
+ro.vendor.xperiaparts.aging.node=/sys/class/power_supply/bms/batt_aging_level
+ro.vendor.xperiaparts.aging.min=3
+ro.vendor.xperiaparts.aging.max_mv=4380
+ro.vendor.xperiaparts.aging.min_mv=4245
+
 # Recovery adb/sideload USB IDs: Sony's, as Android uses (see bootable/recovery etc/init.rc)
 ro.vendor.recovery.usb.vid=0x0FCE
 ro.vendor.recovery.usb.adb.pid=0x3203
@@ -21,3 +32,4 @@ ro.vendor.usb.pid_suffix=203
 
 # XperiaParts: stock screen density (Display density switch, stock-size unlock pattern)
 ro.vendor.xperiaparts.stock_density=420
+# No panel_density: the panel (~422 ppi) is the stock density, which XperiaParts already offers
