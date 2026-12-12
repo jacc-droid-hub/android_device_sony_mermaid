@@ -24,3 +24,8 @@ ro.vendor.usb.pid_suffix=203
 # XperiaParts: stock screen density (Display density switch, stock-size unlock pattern)
 ro.vendor.xperiaparts.stock_density=420
 # No panel_density: the panel (~422 ppi) is the stock density, which XperiaParts already offers
+
+# USB: stock PTP IDs (stock I3223 also uses A201/B201)
+ro.vendor.usb.ptp.vid=0x0fce
+ro.vendor.usb.ptp.pid=0xA201
+ro.vendor.usb.ptp_adb.pid=0xB201
